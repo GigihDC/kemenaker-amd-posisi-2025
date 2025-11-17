@@ -1,16 +1,42 @@
-# saldoku
+🌟 Flow Account
 
-A new Flutter project.
+Flow Account adalah aplikasi mobile untuk mengelola keuangan pribadi. Dengan Flow Account, pengguna dapat mencatat pemasukan, pengeluaran, melampirkan bukti transaksi, serta melihat ringkasan keuangan secara cepat dan intuitif.
 
-## Getting Started
+🚀 Fitur Utama
 
-This project is a starting point for a Flutter application.
+Catat Transaksi dengan Mudah
+Tambah transaksi baru dengan kategori, tipe (pemasukan / pengeluaran), nominal, catatan, dan bukti foto.
 
-A few resources to get you started if this is your first Flutter project:
+Ringkasan Keuangan
+Tampilkan saldo total, total pemasukan, dan total pengeluaran secara real-time.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Lampirkan Bukti Transaksi
+Upload nota, struk, atau foto bukti pembayaran untuk setiap transaksi.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Kalender Interaktif
+Navigasi transaksi berdasarkan tanggal dengan tampilan kalender.
+
+Detail Transaksi
+Lihat informasi lengkap setiap transaksi, termasuk catatan dan bukti gambar.
+
+Onboarding yang Ramah Pengguna
+Tutorial singkat ketika pertama kali membuka aplikasi agar cepat memahami fitur.
+
+📱 Screenshot / UI Preview
+Onboarding	Dashboard	Transaction Detail
+
+
+
+⚙️ Teknologi
+
+Flutter & Dart
+
+Provider (State Management)
+
+TableCalendar (Kalender interaktif)
+
+Image Picker (Lampiran bukti transaksi)
+
+SharedPreferences (Menyimpan status onboarding)
+
+Kompatibel untuk Android, iOS, dan Web
